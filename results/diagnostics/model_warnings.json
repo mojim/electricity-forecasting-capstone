@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "validation",
+    "origin": "2010-03-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-stationary starting autoregressive parameters found. Using zeros as starting parameters."
+  },
+  {
+    "stage": "validation",
+    "origin": "2010-03-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-invertible starting MA parameters found. Using zeros as starting parameters."
+  },
+  {
+    "stage": "validation",
+    "origin": "2010-05-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-stationary starting autoregressive parameters found. Using zeros as starting parameters."
+  },
+  {
+    "stage": "validation",
+    "origin": "2010-05-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-invertible starting MA parameters found. Using zeros as starting parameters."
+  },
+  {
+    "stage": "validation",
+    "origin": "2010-07-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-stationary starting autoregressive parameters found. Using zeros as starting parameters."
+  },
+  {
+    "stage": "validation",
+    "origin": "2010-07-01",
+    "config": [
+      2,
+      0,
+      1
+    ],
+    "warning": "Non-invertible starting MA parameters found. Using zeros as starting parameters."
+  }
+]

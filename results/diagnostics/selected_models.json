@@ -1,0 +1,11 @@
+{
+  "ARIMA": [
+    1,
+    1,
+    1
+  ],
+  "Prophet": {
+    "changepoint_prior_scale": 0.1,
+    "seasonality_mode": "multiplicative"
+  }
+}

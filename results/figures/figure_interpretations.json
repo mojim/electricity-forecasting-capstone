@@ -1,0 +1,77 @@
+[
+  {
+    "number": 1,
+    "file": "01_raw_power.png",
+    "interpretation": "Hourly means summarize the original minute readings for display. Gaps remain unfilled and the axis measures power, not energy."
+  },
+  {
+    "number": 2,
+    "file": "02_coverage.png",
+    "interpretation": "Long missing blocks cannot be reconstructed reliably from observed daily power. Such days are excluded from scoring and filled causally only in model history."
+  },
+  {
+    "number": 3,
+    "file": "03_distribution.png",
+    "interpretation": "Distributions include eligible days across the record. Boxplot extremes are retained as plausible household behavior and do not alone identify faulty meters."
+  },
+  {
+    "number": 4,
+    "file": "04_monthly.png",
+    "interpretation": "Monthly means use eligible daily values and are not monthly total energy. Recurring seasonal differences describe this household without establishing their causes."
+  },
+  {
+    "number": 5,
+    "file": "05_stl.png",
+    "interpretation": "STL is descriptive and uses only the initial training history. Weekly structure and remaining variation show why seasonal and nonseasonal models can differ."
+  },
+  {
+    "number": 6,
+    "file": "06_acf_pacf.png",
+    "interpretation": "Confidence bands are approximate. ACF and PACF inform a small candidate search rather than uniquely proving an ARIMA order."
+  },
+  {
+    "number": 7,
+    "file": "07_splits.png",
+    "interpretation": "The final test period begins on 1 September 2010. The rolling mean is descriptive only and is not a model input."
+  },
+  {
+    "number": 8,
+    "file": "08_arima_forecast.png",
+    "interpretation": "Each dotted line starts a new forecast block. Prediction intervals are model-based and omit uncertainty in the missing-data assumptions."
+  },
+  {
+    "number": 9,
+    "file": "09_prophet_forecast.png",
+    "interpretation": "Each dotted line starts a new forecast block. Prediction intervals are model-based and omit uncertainty in the missing-data assumptions."
+  },
+  {
+    "number": 10,
+    "file": "10_comparison.png",
+    "interpretation": "All model predictions share the same origins and target dates. The final block has 26 calendar days, so nominal 30-day results use all available leads up to 30."
+  },
+  {
+    "number": 11,
+    "file": "11_errors.png",
+    "interpretation": "Negative errors indicate underprediction. Error behavior at high demand is assessed relative to a threshold fixed from pre-test history."
+  },
+  {
+    "number": 12,
+    "file": "12_accuracy.png",
+    "interpretation": "Lower errors are better. These pooled scores summarize the selected test origins and do not establish performance across other households or all seasons."
+  },
+  {
+    "number": 13,
+    "file": "13_residuals.png",
+    "interpretation": "Residual dependence, heavy tails or nonnormality weaken the Gaussian interval assumptions. Ljung-Box statistics are exported separately with model degrees of freedom."
+  },
+  {
+    "number": 14,
+    "file": "14_prophet_components.png",
+    "interpretation": "Trend is measured in kWh per day. Seasonal terms are fractions in multiplicative mode and kWh per day in additive mode. Components are fitted descriptions, not causal effects."
+  },
+  {
+    "number": 15,
+    "file": "15_horizon.png",
+    "interpretation": "The 7-day score uses the first week of each origin. Longer-prefix error need not rise monotonically because different demand episodes enter the score."
+  }
+]

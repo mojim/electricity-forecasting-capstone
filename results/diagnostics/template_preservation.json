@@ -1,0 +1,27 @@
+{
+  "reference_sha256": "a4a692ec40d071fc6759bf57a416b1ed88efc4e3ad09b4994ecb5ac63f0d942a",
+  "unchanged": {
+    "_rels/.rels": true,
+    "word/footnotes.xml": true,
+    "word/endnotes.xml": true,
+    "word/theme/theme1.xml": true,
+    "customXml/item1.xml": true,
+    "customXml/itemProps1.xml": true,
+    "word/numbering.xml": true,
+    "word/webSettings.xml": true,
+    "word/fontTable.xml": true,
+    "docProps/app.xml": true,
+    "customXml/_rels/item1.xml.rels": true
+  },
+  "intentional_edit_parts": [
+    "[Content_Types].xml",
+    "docProps/core.xml",
+    "word/_rels/document.xml.rels",
+    "word/document.xml",
+    "word/footer1.xml",
+    "word/header1.xml",
+    "word/settings.xml",
+    "word/styles.xml"
+  ],
+  "edit_scope": "Student identity, hyperlinks, reviewed sign convention and runtime, black title and heading formatting, table borders, layout corrections and one review comment."
+}

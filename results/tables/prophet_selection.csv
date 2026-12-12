@@ -1,0 +1,5 @@
+configuration,validation_RMSE,validation_MAE
+"{""changepoint_prior_scale"": 0.1, ""seasonality_mode"": ""multiplicative""}",5.147404126818659,3.962753664670848
+"{""changepoint_prior_scale"": 0.1, ""seasonality_mode"": ""additive""}",5.147413900050794,3.983801071653177
+"{""changepoint_prior_scale"": 0.01, ""seasonality_mode"": ""multiplicative""}",5.297099433280331,4.057530624654858
+"{""changepoint_prior_scale"": 0.01, ""seasonality_mode"": ""additive""}",5.306798592897187,4.069867227766127

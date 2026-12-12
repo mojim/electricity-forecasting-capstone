@@ -1,0 +1,41 @@
+{
+  "raw_records": 2075259,
+  "raw_columns": 9,
+  "start": "2006-12-16 17:24:00",
+  "end": "2010-11-26 21:02:00",
+  "duplicate_timestamps": 0,
+  "missing_by_column": {
+    "Global_active_power": 25979,
+    "Global_reactive_power": 25979,
+    "Voltage": 25979,
+    "Global_intensity": 25979,
+    "Sub_metering_1": 25979,
+    "Sub_metering_2": 25979,
+    "Sub_metering_3": 25979
+  },
+  "invalid_negative_by_column": {
+    "Global_active_power": 0,
+    "Global_reactive_power": 0,
+    "Voltage": 0,
+    "Global_intensity": 0,
+    "Sub_metering_1": 0,
+    "Sub_metering_2": 0,
+    "Sub_metering_3": 0
+  },
+  "sha256": "4259c9d7ece5dbee9ab8d53682baac68d791c864f0f64a52b4043cb3b90894b7",
+  "bytes": 132960755,
+  "encoding": "UTF-8 / ASCII-compatible",
+  "delimiter": ";",
+  "decimal": ".",
+  "missing_timestamps": 0,
+  "off_minute_timestamps": 0,
+  "calendar_days": 1442,
+  "partial_boundary_days": 2,
+  "model_calendar_days": 1440,
+  "eligible_99pct_days": 1411,
+  "complete_measurement_days": 1358,
+  "unusable_daily_targets": 29,
+  "raw_valid_power_min": 0.076,
+  "raw_valid_power_max": 11.122,
+  "scaled_small_gap_days": 53
+}

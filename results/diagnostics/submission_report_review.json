@@ -1,0 +1,72 @@
+[
+  {
+    "before": "[Student full name] / [Student ID]",
+    "after": "Mojtaba Mohammed",
+    "reason": "User-provided identity or verified publication link"
+  },
+  {
+    "before": "Master of Information Technology / [Department]",
+    "after": "Master's in Information Technology",
+    "reason": "User-provided identity or verified publication link"
+  },
+  {
+    "before": "[Instructor name]",
+    "after": "Dr. Mustafa K. Taqi",
+    "reason": "User-provided identity or verified publication link"
+  },
+  {
+    "before": "[Academic year] / [Submission date]",
+    "after": "2026–2027 / December 14, 2026",
+    "reason": "User-provided identity or verified publication link"
+  },
+  {
+    "before": "[Repository URL to be added after publication]",
+    "after": "https://github.com/mojim/electricity-forecasting-capstone",
+    "reason": "User-provided identity or verified publication link"
+  },
+  {
+    "before": "Al-Furat Al-Awsat Technical University\nTechnical College of Management\nMaster of Information Technology\nCourse: Data Analysis",
+    "after": "Al-Furat Al-Awsat Technical University\nTechnical College of Management\nMaster's in Information Technology\nCourse: Data Analysis",
+    "reason": "Program wording supplied by the student"
+  },
+  {
+    "before": "Academic integrity declaration for student review and signature: I confirm that this report reflects analysis I have reviewed and can explain, and that external datasets, software and sources are credited. AI-assisted preparation is disclosed in Section 7. [Student signature and date]",
+    "after": "Academic integrity declaration for student review and signature: I confirm that this report reflects analysis I have reviewed and can explain, and that external datasets, software and sources are credited. AI-assisted preparation is disclosed in Section 7. Student signature: ____________________  Date: ____________________",
+    "reason": "Keep the declaration unsigned for the student"
+  },
+  {
+    "before": "For errors e = y − forecast, MAE = mean(|e|), RMSE = sqrt(mean(e²)), and MAPE = 100 mean(|e/y|). All scored actuals exceed the 10^-6 kWh safeguard, permitting MAPE. sMAPE divides absolute error by the mean absolute actual and forecast. MASE divides MAE by the mean absolute lag-7 difference calculated once from history ending 31 August. MAE/RMSE use kWh; percentage metrics and MASE are dimensionless. Lower values are better. MASE below one compares against an in-sample scale, not necessarily the held-out seasonal naive score.",
+    "after": "For signed forecast errors e = forecast − y, MAE = mean(|e|), RMSE = sqrt(mean(e²)), and MAPE = 100 mean(|e/y|). Bias is mean(e), so a negative value indicates underprediction. All scored actuals exceed the 10^-6 kWh safeguard, permitting MAPE. sMAPE divides absolute error by the mean absolute actual and forecast. MASE divides MAE by the mean absolute lag-7 difference calculated once from history ending 31 August. MAE/RMSE and bias use kWh; percentage metrics and MASE are dimensionless. Lower MAE/RMSE values are better. MASE below one compares against an in-sample scale, not necessarily the held-out seasonal naive score.",
+    "reason": "Make signed error convention consistent with exported bias"
+  },
+  {
+    "before": "The 7-day score includes 21 observations. Timing measures this machine and excludes data loading, EDA and tuning.",
+    "after": "The 7-day score includes 21 observations. Runtime uses the packaged runtime.csv, measures fitting and prediction, and excludes loading, EDA and tuning. Timings vary by execution.",
+    "reason": "Synchronize runtime with the actual packaged CSV"
+  },
+  {
+    "before": "The CC BY 4.0 license permits use with attribution [1]. Household traces may expose routines, so the study avoids reidentification and does not infer personal attributes. A single French dwelling is unrepresentative of other climates, present consumption or Iraqi households. No credentials or restricted external datasets are included. The local original is retained; Git ignores the large raw text and provides retrieval instructions.",
+    "after": "The CC BY 4.0 license permits use with attribution [1]. Household traces may expose routines, so the study avoids reidentification and does not infer personal attributes. A single French dwelling is unrepresentative of other climates, present consumption or Iraqi households. No credentials or restricted external datasets are included. Git excludes the 132,960,755-byte raw text from source history. The complete GitHub release ZIP includes the supplied raw file with its attribution and SHA-256 for reproducibility.",
+    "reason": "Distinguish source repository from complete release archive"
+  },
+  {
+    "before": "AI assisted code, analysis organization and document drafting. The student must independently review the source, reproduce the results and understand the methodological choices before signing the integrity declaration. Unknown personal and instructor details remain marked fields. No repository URL, DOI registration or completed university submission is asserted.",
+    "after": "AI assisted code, analysis organization, document drafting and presentation design. The student must independently review the source, reproduce the results and understand the methodological choices before signing the integrity declaration. The supplied student, program, instructor, academic year and submission date are recorded on the cover. The repository and complete release ZIP are linked in the submission record. No DOI registration or completed university submission is asserted.",
+    "reason": "Remove obsolete identity and publication placeholders while retaining disclosure"
+  },
+  {
+    "before": "Student action: fill identity, instructor, academic year and submission date.",
+    "after": "Completed: supplied student name, program, instructor, academic year and submission date recorded.",
+    "reason": "Identity completed"
+  },
+  {
+    "before": "Student action: review the analysis, sign the declaration and publish or provide an approved repository link.",
+    "after": "Student action: review the analysis, sign the integrity declaration when appropriate, and rehearse the presentation and defense.",
+    "reason": "Do not imply a student signature or university submission"
+  },
+  {
+    "before": "Not applicable yet: no public DOI or repository URL has been claimed.",
+    "after": "Repository and complete project download links appear on the cover and in Appendix B. A report DOI remains unpublished and optional.",
+    "reason": "Reflect publication status"
+  }
+]

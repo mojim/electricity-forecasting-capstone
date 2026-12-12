@@ -1,0 +1,82 @@
+FILE: Projects Titles.docx
+[Title] Week 15 Capstone Assessment
+[Subtitle] Data Analysis — Individual Master’s Projects
+[Normal] Each student should submit a reproducible analytical investigation and defend their methodological choices.
+[Heading 1] Assigned Project Titles
+[Heading 2] Project 01: Exploratory Data Analysis and Statistical Investigation of Factors Affecting Student Academic Performance
+[Normal] Syllabus alignment: EDA, correlation, hypothesis testing
+Suggested dataset: UCI Student Performance
+Suggested tools: Pandas, SciPy, Seaborn
+[Heading 2] Project 02: Comparative Analysis of Linear Regression and Machine Learning Models for House Price Prediction
+[Normal] Syllabus alignment: Regression, model evaluation
+Suggested dataset: California Housing
+Suggested tools: Scikit-learn, Statsmodels
+[Heading 2] Project 03: Customer Segmentation Using K-Means and Hierarchical Clustering: A Comparative Study
+[Normal] Syllabus alignment: Clustering, visualization
+Suggested dataset: UCI Online Retail
+Suggested tools: Pandas, Scikit-learn
+[Heading 2] Project 04: Time Series Analysis and Forecasting of Electricity Consumption Using ARIMA and Prophet
+[Normal] Syllabus alignment: Time series and forecasting
+Suggested dataset: Household Electric Power Consumption
+Suggested tools: Statsmodels, Prophet
+[Heading 2] Project 05: Sentiment Analysis of Social Media Text Using Traditional NLP and Machine Learning Techniques
+[Normal] Syllabus alignment: NLP, classification
+Suggested dataset: IMDb Movie Reviews (text sentiment alternative)
+Suggested tools: NLTK, Scikit-learn
+[Heading 2] Project 06: Statistical Evaluation of Marketing Campaign Effectiveness Using A/B Testing
+[Normal] Syllabus alignment: Statistical inference, confidence intervals
+Suggested dataset: Marketing A/B testing dataset
+Suggested tools: SciPy, Statsmodels
+[Heading 2] Project 07: Predicting Customer Churn Using Logistic Regression and Classification Models
+[Normal] Syllabus alignment: Regression and classification
+Suggested dataset: IBM Telco Customer Churn
+Suggested tools: Scikit-learn, Seaborn
+[Heading 2] Project 08: Interactive Business Intelligence Dashboard for Sales Performance Analysis and Decision-Making
+[Normal] Syllabus alignment: Visualization and storytelling
+Suggested dataset: Sample Superstore Sales
+Suggested tools: Power BI, Plotly
+[Heading 2] Project 09: Anomaly Detection in Financial Transactions Using Statistical and Unsupervised Learning Techniques
+[Normal] Syllabus alignment: EDA, anomaly detection
+Suggested dataset: Credit Card Fraud Detection
+Suggested tools: Scikit-learn, Pandas
+[Heading 2] Project 10: Comparative Performance Analysis of Pandas and PySpark for Large-Scale Data Processing
+[Normal] Syllabus alignment: Big data and distributed analytics
+Suggested dataset: NYC Taxi Trip Records
+Suggested tools: Pandas, PySpark
+[Heading 2] Project 11: Privacy-Preserving Data Analysis: Evaluating Anonymization Techniques and Their Impact on Analytical Accuracy
+[Normal] Syllabus alignment: Ethics, privacy and preprocessing
+Suggested dataset: UCI Adult Income
+Suggested tools: Pandas, Scikit-learn
+[Heading 2] Project 12: Design and Evaluation of a Cloud-Based Data Analytics Pipeline Using AWS Services
+[Normal] Syllabus alignment: Big data and cloud analytics
+Suggested dataset: Public sales/transaction dataset
+Suggested tools: AWS S3, Athena, Python
+[Heading 1] Minimum Project Requirements
+[List Bullet] Define the problem, objectives and 2–3 research questions.
+[List Bullet] Describe dataset provenance, features, quality and limitations.
+[List Bullet] Perform appropriate preprocessing and exploratory data analysis.
+[List Bullet] Implement and justify at least two methods or experimental configurations.
+[List Bullet] Evaluate results with task-appropriate metrics and discuss limitations.
+[List Bullet] Provide conclusions, reproducible code and data access instructions.
+[Heading 1] Week 15 Assessment Rubric
+[Heading 1] Submission and Presentation
+[List Bullet] Jupyter Notebook (.ipynb) with complete code, plots and results.
+[List Bullet] Technical report (8–12 pages) with references and limitations.
+[List Bullet] 10–12-minute presentation plus a 5-minute technical defense.
+[List Bullet] GitHub repository with README, dependencies and dataset access instructions.
+[Normal] Note: Datasets and tools are recommendations, not mandatory syllabus prescriptions. Students should verify access, permissions and suitability. For dashboards, privacy or infrastructure projects, use evaluation metrics appropriate to the problem rather than predictive accuracy.
+TABLE 0
+Criterion | Marks
+Problem definition and research objectives | 10
+Data collection and preprocessing | 15
+EDA and data visualization | 15
+Analytical methods and implementation | 20
+Evaluation, comparison and interpretation | 20
+Presentation and technical defense | 15
+Reproducibility and documentation | 5
+TOTAL | 100
+GEOMETRY: width=8.5, height=11.0, margins=[1.0, 1.0, 1.25, 1.25]
+STYLE Normal: font=Aptos size=10.0 spacing=None
+STYLE Title: font=None size=26.0 spacing=1.0
+STYLE Heading 1: font=None size=14.0 spacing=None
+STYLE Heading 2: font=None size=13.0 spacing=None

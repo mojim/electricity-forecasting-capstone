@@ -1,0 +1,4 @@
+partition,start,end,calendar_n,strict_observed_n
+training,2006-12-17,2010-02-28,1170,1106
+validation,2010-03-01,2010-08-31,184,171
+test,2010-09-01,2010-11-25,86,81
